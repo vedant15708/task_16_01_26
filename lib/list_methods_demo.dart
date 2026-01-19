@@ -4,39 +4,37 @@ void main() {
   var words = <String>['one', 'two', 'three'];
   List<Object> mixedList = [1, 'hello', 2.56, 'flutter', 5, 'true'];
 
-  print(colors.sublist(1, 3)); // [Blue, Green]
-  print(colors.sublist(3)); // [Yellow]
+  print(colors.sublist(1, 3));
+  print(colors.sublist(3));
 
   numbers.shuffle();
-  print(numbers); //prints numbers in random order
+  print(numbers);
 
   final reversedOrder = numbers.reversed;
-  print(reversedOrder); //print numbers in reverse order
+  print(reversedOrder);
 
-  var map = words.asMap(); //{0: one , 1: two , 2: three}
+  var map = words.asMap();
   print(map);
-  print(map.keys.toList()); //[0,1,2]
+  print(map.keys.toList());
 
   Iterable<int> integers = mixedList.whereType<int>();
-  print(integers); //(1,5)
+  print(integers);
 
   final range = colors.getRange(0, 3);
-  print(range.join(', ')); //Red , Blue, Green
+  print(range.join(', '));
 
   final replacements = [6, 7];
   numbers.replaceRange(1, 4, replacements);
-  print(numbers); // based on updated list it will give replacements
+  print(numbers);
   numbers.insertAll(1, replacements);
-  print(numbers); //  based on updated list it will give replacements
+  print(numbers);
 
   var result = numbers.firstWhere((element) => element < 5);
-  print(result); //first element which is less then 5
+  print(result);
 
   final numbers1 = <int>[1, 2, 3, 4, 5, 6, 7];
   var result1 = numbers1.singleWhere((element) => element < 2);
-  print(
-    result1,
-  ); // 1 only one element match then only give output otherwise show state error
+  print(result1);
 
   int sum = numbers.fold(
     0,
@@ -52,7 +50,6 @@ void main() {
     (previousValue, element) => previousValue + element.length,
   );
 
-  ///calculating the total length of strings in a list into a single integer.
   print(result3);
 
   var planets = <String>['Earth', 'Jupiter'];
