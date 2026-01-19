@@ -1,0 +1,9 @@
+# Mark C++ files in platform folders as non-detectable for language stats
+/windows/**/*.cpp linguist-detectable=false
+/windows/**/*.cc linguist-detectable=false
+/linux/**/*.cpp linguist-detectable=false
+/linux/**/*.cc linguist-detectable=false
+
+# Exclude build-related files and directories
+/build/** linguist-generated=true
+*.class linguist-generated=true
